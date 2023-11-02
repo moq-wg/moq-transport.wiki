@@ -20,8 +20,19 @@ Roles: Client/Server and generic relay
 
 Source: Not yet public, built on proxygen's [WebTransport](https://github.com/facebook/proxygen/blob/main/proxygen/lib/http/webtransport/WebTransport.h)
 
-3.
+### 3. moq-rs
 
+Language: Rust
+
+Roles: Client/Server and relay
+
+Source: https://github.com/kixelated/moq-rs
+
+For latest draft see branch `moq-transport-01` PR: https://github.com/kixelated/moq-rs/pull/115
+
+Public relay running `moq-transport-01` branch: `fly-moq-relay.englishm.net:4443`
+
+See also: https://quic.video
 
 ## Applications built on moqt
 
