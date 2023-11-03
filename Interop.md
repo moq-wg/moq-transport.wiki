@@ -35,7 +35,7 @@ Public relay running `moq-transport-01` branch: `fly-moq-relay.englishm.net:4443
 
 See also: https://quic.video
 
-### 4. moq-rs
+### 4. moq-js
 
 Language: Typescript
 
