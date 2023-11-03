@@ -29,7 +29,7 @@ Roles: Client/Server and Relay
 Source: https://github.com/kixelated/moq-rs
 
 For latest draft see branch `moq-transport-01` PR: https://github.com/kixelated/moq-rs/pull/115
-NOTE: Advertising version 0xbad01 until the forks are removed.
+NOTE: Advertising version `0xbad01` until the forks are moved to extensions.
 
 Public relay running `moq-transport-01` branch: `fly-moq-relay.englishm.net:4443`
 
@@ -44,7 +44,7 @@ Roles: Client
 Source: https://github.com/kixelated/moq-js
 
 For latest draft see branch `moq-transport-01` PR: https://github.com/kixelated/moq-js/pull/73
-NOTE: Advertising version 0xbad01 until the forks are removed.
+NOTE: Advertising version `0xbad01` until the forks are moved to extensions.
 
 See also: https://quic.video
 
