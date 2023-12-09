@@ -12,7 +12,7 @@ Source Code: https://github.com/google/quiche/tree/main/quiche/quic/moqt
 
 Draft support: moq-transport-00 (modified)
 
-### 2.  MetaMoQ
+### 2.  moqxygen
 
 Language: C++
 
