@@ -28,10 +28,9 @@ Roles: Client/Server and Relay
 
 Source: https://github.com/kixelated/moq-rs
 
-For latest draft see branch `moq-transport-01` PR: https://github.com/kixelated/moq-rs/pull/115
-NOTE: Advertising version `0xbad01` until the forks are moved to extensions.
+For latest draft see branch `me/draft-ietf-moq-transport-04` PR: https://github.com/kixelated/moq-rs/pull/172
 
-Public relay running `moq-transport-01` branch: `fly-moq-relay.englishm.net:4443`
+Public relay running `me/draft-ietf-moq-transport-04` branch: `norsk-moq-linode-chicago.englishm.net:4443`
 
 See also: https://quic.video
 
