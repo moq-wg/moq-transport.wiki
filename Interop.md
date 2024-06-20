@@ -12,13 +12,13 @@ Source Code: https://github.com/google/quiche/tree/main/quiche/quic/moqt
 
 Draft support: moq-transport-00 (modified)
 
-### 2.  moqxygen
+### 2.  moxygen
 
 Language: C++
 
 Roles: Client/Server and generic relay
 
-Source: Not yet public, built on proxygen's [WebTransport](https://github.com/facebook/proxygen/blob/main/proxygen/lib/http/webtransport/WebTransport.h)
+Source:  https://github.com/facebookexperimental/moxygen
 
 ### 3. moq-rs
 
