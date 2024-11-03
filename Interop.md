@@ -55,8 +55,6 @@ Roles: Client/Server
 
 Source: https://github.com/mengelbart/moqtransport
 
-Draft support: draft-ietf-moq-transport-00, (-05 regarding message types)
-
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
