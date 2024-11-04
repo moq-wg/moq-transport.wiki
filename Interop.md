@@ -55,6 +55,14 @@ Roles: Client/Server
 
 Source: https://github.com/mengelbart/moqtransport
 
+### 6. moq-wasm
+
+Language: Rust
+
+Roles: Client/Server and Relay
+
+Source: https://github.com/nttcom/moq-wasm
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
