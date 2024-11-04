@@ -61,4 +61,4 @@ Include documentation/specification for how the application works, link to serve
 
 1. moq-chat (https://afrind.github.io/draft-frindell-moq-chat/draft-frindell-moq-chat.html)
 2. warp (https://github.com/kixelated/moq-rs/blob/main/HACKATHON.md#cmaf-media)
-3.
+3. video-streaming-demo (https://github.com/kota-yata/media-over-quic-experiment)
