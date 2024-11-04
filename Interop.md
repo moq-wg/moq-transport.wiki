@@ -63,6 +63,14 @@ Roles: Client/Server and Relay
 
 Source: https://github.com/nttcom/moq-wasm
 
+### 7. quicr
+
+Language: c++
+
+Roles: Client/Server
+
+Source: https://github.com/Quicr/libquicr
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
