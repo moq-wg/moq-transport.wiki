@@ -24,28 +24,32 @@ Source:  https://github.com/facebookexperimental/moxygen
 
 Language: Rust
 
-Roles: Client/Server and Relay
+Roles: Client/Server Publisher/Subscriber, and Relay, media application using a CMAF-based streaming format w/ JSON catalog
 
-Source: https://github.com/kixelated/moq-rs
+Source: https://github.com/englishm/moq-rs
 
-For latest draft see branch `me/draft-ietf-moq-transport-04` PR: https://github.com/kixelated/moq-rs/pull/172
+(Forked from kixelated/moq-rs to maintain compatibility with MoQ WG drafts)
 
-Public relay running `me/draft-ietf-moq-transport-04` branch: `norsk-moq-linode-chicago.englishm.net:4443`
+Multiple protocol versions are not supported simultaneously, but implementations supporting older draft versions are maintained in branches:
 
-See also: https://quic.video
+- [draft-04](https://github.com/englishm/moq-rs/tree/draft-ietf-moq-transport-04)
+- [draft-05](https://github.com/englishm/moq-rs/tree/draft-ietf-moq-transport-05)
+
+draft-06 in progress: https://github.com/englishm/moq-rs/pull/8
+
+Public relay currently running draft-04: `norsk-moq-linode-chicago.englishm.net:4443`
 
 ### 4. moq-js
 
 Language: Typescript
 
-Roles: Client
+Roles: Client Publisher, Client Subscriber, media application using a CMAF-based streaming format w/ JSON catalog
 
-Source: https://github.com/kixelated/moq-js
+Source: https://github.com/englishm/moq-js
 
-For latest draft see branch `moq-transport-01` PR: https://github.com/kixelated/moq-js/pull/73
-NOTE: Advertising version `0xbad01` until the forks are moved to extensions.
+draft-05 in progress: https://github.com/englishm/moq-js/pull/1
 
-See also: https://quic.video
+(Forked from kixelated/moq-rs to maintain compatibility with MoQ WG drafts)
 
 ### 5. moqtransport
 
@@ -89,3 +93,4 @@ Include documentation/specification for how the application works, link to serve
 4. Web based live streaming encoder (https://github.com/facebookexperimental/moq-encoder-player)
 5. Web based video player (https://github.com/facebookexperimental/moq-encoder-player)
 6. Web based video conference demo (https://github.com/facebookexperimental/moq-encoder-player)
+7. Norsk (https://norsk.video) (proprietary, has experimental support for MoQ as an output)
