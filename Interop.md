@@ -83,6 +83,15 @@ Roles: Client (Publisher and Subscriber for media applications)
 
 Source: https://github.com/facebookexperimental/moq-encoder-player
 
+### 9. aiomoqt-python
+
+Language: Python
+
+Roles: Client(Publisher and Subscriber), Server(Publisher and Subscriber), Protocol API
+
+Source: https://github.com/gmarzot/aiomoqt-python
+
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
