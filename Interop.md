@@ -95,6 +95,13 @@ Roles: Client(Publisher and Subscriber), Server(Publisher and Subscriber), Proto
 
 Source: https://github.com/gmarzot/aiomoqt-python
 
+### 10. moqtail (draft-10)
+
+Language: Typescript
+
+Roles: Client Publisher, Client Subscriber, video/audio streaming with moq-mi packaging
+
+Source: https://github.com/kota-yata/moqtail
 
 ## Applications built on moqt
 
@@ -104,6 +111,5 @@ Include documentation/specification for how the application works, link to serve
 2. warp (https://github.com/kixelated/moq-rs/blob/main/HACKATHON.md#cmaf-media)
 3. video-streaming-demo (https://github.com/kota-yata/media-over-quic-experiment)
 4. Web based live streaming encoder (https://github.com/facebookexperimental/moq-encoder-player)
-5. Web based video player (https://github.com/facebookexperimental/moq-encoder-player)
 6. Web based video conference demo (https://github.com/facebookexperimental/moq-encoder-player)
 7. Norsk (https://norsk.video) (proprietary, has experimental support for MoQ as an output)
