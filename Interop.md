@@ -43,6 +43,8 @@ draft-06 in progress: https://github.com/englishm/moq-rs/pull/8
 
 Public relay currently running draft-04: `norsk-moq-linode-chicago.englishm.net:4443`
 
+draft-13/14 in progress: https://github.com/sgodin/moq-rs/tree/sgodin-update-messaging-to-draft-13
+
 ### 4. moq-js
 
 Language: Typescript
