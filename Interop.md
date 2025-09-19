@@ -107,6 +107,21 @@ Roles: Client Publisher, Client Subscriber, video/audio streaming with moq-mi pa
 
 Source: https://github.com/kota-yata/moqtail
 
+### 11. imquic
+
+Language: C
+
+Roles: Client/Server Publisher/Subscriber, and Relay, library, with demo applications
+
+Source: https://github.com/meetecho/imquic
+
+Support for multiple protocol versions, from v06 to v14 (WIP), in two different groups:
+
+- "any" = from v11 to v14
+- "legacy" = from v06 to v10
+
+draft-14 in progress: https://github.com/meetecho/imquic/pull/15
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
