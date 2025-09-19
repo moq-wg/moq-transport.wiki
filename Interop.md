@@ -14,7 +14,9 @@ Role: Client/Server
 
 Source Code: https://github.com/google/quiche/tree/main/quiche/quic/moqt
 
-Draft support: moq-transport-00 (modified)
+Draft support: moq-transport-14
+
+Documentation: https://github.com/moq-wg/Implementations/blob/main/Google.md
 
 ### 2.  moxygen
 
