@@ -10,13 +10,13 @@ Include language, client/server/relay, source code link if available, optional a
 
 Language: C++
 
-Role: Client/Server
+Role: Relay (Webtransport only, SUBSCRIBE and PUBLISH_NAMESPACE only)
 
 Source Code: https://github.com/google/quiche/tree/main/quiche/quic/moqt
 
 Draft support: moq-transport-14
 
-Documentation: https://github.com/moq-wg/Implementations/blob/main/Google.md
+Documentation: https://github.com/google/quiche/README.md
 
 ### 2.  moxygen
 
