@@ -10,13 +10,20 @@ Include language, client/server/relay, source code link if available, optional a
 
 Language: C++
 
-Role: Relay (Webtransport only, SUBSCRIBE and PUBLISH_NAMESPACE only)
+Role: Relay (Webtransport only, SUBSCRIBE, SUBSCRIBE_NAMESPACE, and PUBLISH_NAMESPACE only)
+
+Role: moq-chat client (same restrictions)
 
 Source Code: https://github.com/google/quiche/tree/main/quiche/quic/moqt
 
 Draft support: moq-transport-14
 
 Documentation: https://github.com/google/quiche/README.md
+
+Location: The relay is often running at https://quichemoq.dev:443 (any path will work). Ping
+@Martin Duke on slack if it's not running.
+
+Note: Currently using a self-signed certificate, have your client be gentle.
 
 ### 2.  moxygen
 
