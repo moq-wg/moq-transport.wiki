@@ -23,6 +23,8 @@ Documentation: https://github.com/google/quiche/README.md
 Location: The relay is often running at https://quichemoq.dev:443 (any path will work). Ping
 @Martin Duke on slack if it's not running.
 
+Known bug: DATAGRAM is currently forwarded on a subgroup.
+
 Note: Currently using a self-signed certificate, have your client be gentle.
 
 ### 2.  moxygen
