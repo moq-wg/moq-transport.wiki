@@ -35,6 +35,10 @@ Roles: Client/Server and generic relay
 
 Source:  https://github.com/facebookexperimental/moxygen
 
+URL: https://fb.mvfst.net:9448/moq-relay or moqt://fb.mvfst.net:9448
+
+Supports Version: 12, 13, 14 and will ALPN with draft-15 but support is not complete.
+
 ### 3. moq-rs
 
 Language: Rust
