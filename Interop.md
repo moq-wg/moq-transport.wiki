@@ -135,6 +135,14 @@ Support for multiple protocol versions, from v06 to v14 (WIP), in two different 
 
 draft-14 in progress: https://github.com/meetecho/imquic/pull/15
 
+### 12. XQUIC
+
+Language: C
+Roles:Client/Server Publisher/Subscriber, and Relay, library, with demo applications
+Source: https://github.com/alibaba/xquic stable branch
+        https://github.com/alibaba/xquic/tree/moq-dev dev branch 
+Support draft-14/15(WIP) in dev branch, and support draft-05 in stable branch.
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
