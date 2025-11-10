@@ -149,6 +149,18 @@ https://github.com/alibaba/xquic/tree/moq-dev dev branch 
 
 Support draft-14/15(WIP) in dev branch, and support draft-05 in stable branch.
 
+### 13. MOQtail
+
+Language: Rust, Typescript
+
+Roles: Publisher, Subscriber, and Relay
+
+Source: https://github.com/moqtail/moqtail
+
+Support: draft-14
+
+Demos: https://moqtail.dev
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
