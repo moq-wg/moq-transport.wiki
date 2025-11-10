@@ -45,20 +45,20 @@ Language: Rust
 
 Roles: Client/Server Publisher/Subscriber, and Relay, media application using a CMAF-based streaming format w/ JSON catalog
 
-Source: https://github.com/englishm/moq-rs
+Source: https://github.com/cloudflare/moq-rs
 
-(Forked from kixelated/moq-rs to maintain compatibility with MoQ WG drafts)
+(Moved from englishm/moq-rs which was originally forked from kixelated/moq-rs to maintain compatibility with MoQ WG drafts)
 
 Multiple protocol versions are not supported simultaneously, but implementations supporting older draft versions are maintained in branches:
 
 - [draft-04](https://github.com/englishm/moq-rs/tree/draft-ietf-moq-transport-04)
 - [draft-05](https://github.com/englishm/moq-rs/tree/draft-ietf-moq-transport-05)
+- ...
+- [draft-07](https://github.com/englishm/moq-rs/tree/draft-ietf-moq-transport-07)
 
-draft-06 in progress: https://github.com/englishm/moq-rs/pull/8
+draft-14 support is on main
 
-Public relay currently running draft-04: `norsk-moq-linode-chicago.englishm.net:4443`
-
-draft-13/14 in progress: https://github.com/sgodin/moq-rs/tree/sgodin-update-messaging-to-draft-13
+Public relay currently running draft-14: `interop-relay.cloudflare.mediaoverquic.com` port `443` (supports both WebTransport and raw QUIC)
 
 ### 4. moq-js
 
