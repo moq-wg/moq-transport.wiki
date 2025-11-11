@@ -128,12 +128,7 @@ Roles: Client/Server Publisher/Subscriber, and Relay, library, with demo applica
 
 Source: https://github.com/meetecho/imquic
 
-Support for multiple protocol versions, from v06 to v14 (WIP), in two different groups:
-
-- "any" = from v11 to v14
-- "legacy" = from v06 to v10
-
-draft-14 in progress: https://github.com/meetecho/imquic/pull/15
+Support for multiple protocol versions, from v11 to v15
 
 ### 12. XQUIC
 
