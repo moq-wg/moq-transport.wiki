@@ -88,13 +88,17 @@ Roles: Client/Server and Relay
 
 Source: https://github.com/nttcom/moq-wasm
 
-### 7. quicr
+### 7. libquicr
 
 Language: c++
 
-Roles: Client/Server
+Roles: Client/Server API library
 
 Source: https://github.com/Quicr/libquicr
+
+Description: Library for both clients and servers to implement MOQT
+
+API Docs: https://www.quicr.org
 
 ### 8. MOQ Encoder-Player
 
@@ -155,6 +159,16 @@ Source: https://github.com/moqtail/moqtail
 Support: draft-14
 
 Demos: https://moqtail.dev
+
+### 14. LAPS
+
+Language: C++
+
+Roles: Relay with peering
+
+Source: https://github.com/quicr/laps
+
+Support: Latest MOQT
 
 ## Applications built on moqt
 
