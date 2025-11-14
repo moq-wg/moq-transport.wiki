@@ -25,8 +25,6 @@ Location: The relay is often running at https://quichemoq.dev:443 (any path will
 
 Known bug: DATAGRAM is currently forwarded on a subgroup.
 
-Note: Currently using a self-signed certificate, have your client be gentle.
-
 ### 2.  moxygen
 
 Language: C++
