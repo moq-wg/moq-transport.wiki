@@ -2,6 +2,12 @@
 
 The current editable interop spreadsheet/matrix is located  [here](https://docs.google.com/spreadsheets/d/1uBVmUWdm-UZeEQQlPMBSNOa2L7xDwc7cTXwTXX8fSfw)
 
+## Interop Runner
+
+There is now a framework for automating interop testing with a goal of eventually replacing the manually updated spreadsheet.
+
+Please see https://github.com/englishm/moq-interop-runner/ for details.
+
 ## MoQT Implementations
 
 Include language, client/server/relay, source code link if available, optional affiliation
