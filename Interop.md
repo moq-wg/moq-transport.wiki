@@ -134,7 +134,9 @@ Roles: Client/Server Publisher/Subscriber, and Relay, library, with demo applica
 
 Source: https://github.com/meetecho/imquic
 
-Support for multiple protocol versions, from v11 to v15
+Support for multiple protocol versions, from v11 to v16
+
+Location: The relay is often running at [https://lminiero.it:9000](https://lminiero.it:9000/) (any path will work). Ping @Lorenzo Miniero on slack if it's not running
 
 ### 12. XQUIC
 
