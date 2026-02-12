@@ -172,12 +172,20 @@ Source: https://github.com/quicr/laps
 
 Support: Latest MOQT
 
+### 15. moq.dev
+Language: Rust + Typescript
+Roles: All
+Source: https://github.com/moq-dev/moq
+Support: 14-16
+Relay: https://cdn.moq.dev/anon
+Demo: https://moq.dev
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
 
 1. moq-chat (https://afrind.github.io/draft-frindell-moq-chat/draft-frindell-moq-chat.html)
-2. warp (https://github.com/kixelated/moq-rs/blob/main/HACKATHON.md#cmaf-media)
+2. hang.live (https://hang.live)
 3. video-streaming-demo (https://github.com/kota-yata/media-over-quic-experiment)
 4. Web based live streaming encoder (https://github.com/facebookexperimental/moq-encoder-player)
 6. Web based video conference demo (https://github.com/facebookexperimental/moq-encoder-player)
