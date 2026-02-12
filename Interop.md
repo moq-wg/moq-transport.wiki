@@ -173,12 +173,13 @@ Source: https://github.com/quicr/laps
 Support: Latest MOQT
 
 ### 15. moq.dev
-Language: Rust + Typescript
-Roles: All
-Source: https://github.com/moq-dev/moq
-Support: 14-16
-Relay: https://cdn.moq.dev/anon
-Demo: https://moq.dev
+- **Language**: Rust + Typescript
+- **Roles**: All
+- **Source**: https://github.com/moq-dev/moq
+- **Drafts**: 14-16
+- **Protocols**: WebTransport, QUIC, WebSocket\*
+- **Relay**: https://cdn.moq.dev/anon
+- **Demo**: https://moq.dev
 
 ## Applications built on moqt
 
