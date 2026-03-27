@@ -110,13 +110,13 @@ Roles: Client (Publisher and Subscriber for media applications)
 
 Source: https://github.com/facebookexperimental/moq-encoder-player
 
-### 9. aiomoqt-python
+### 9. aiomoqt (draft-14)
 
 Language: Python
 
 Roles: Client(Publisher and Subscriber), Server(Publisher and Subscriber), Protocol API
 
-Source: https://github.com/gmarzot/aiomoqt-python
+Source: https://github.com/gmarzot/aiomoqt
 
 ### 10. moqtail (draft-10)
 
