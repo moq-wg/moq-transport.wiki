@@ -1,1 +1,0 @@
-Jordi Cenzano (Meta): 9-12
