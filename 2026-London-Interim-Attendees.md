@@ -3,3 +3,4 @@
 3. Zaheduzzaman Sarker (Nokia) [June 10-12]
 4. Jordi Cenzano (Meta) [June 09-12]
 5. Renan Dincer [June 09-12]
+6. Martin Duke (Google) (10-12)
