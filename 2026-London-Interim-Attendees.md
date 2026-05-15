@@ -1,3 +1,4 @@
 1. Mike English (Cloudflare) [confirmed, June 9 - 12]
 2. Will Law (Akamai) [June 11-12]
 3. Zaheduzzaman Sarker (Nokia) [June 10-12]
+4. Jordi Cenzano (Meta) [June 09-12]
