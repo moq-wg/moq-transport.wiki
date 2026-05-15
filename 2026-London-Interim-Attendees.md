@@ -4,3 +4,4 @@
 4. Jordi Cenzano (Meta) [June 09-12]
 5. Renan Dincer [June 09-12]
 6. Martin Duke (Google) (10-12)
+7. Aman Sharma (Meta) (June 9 - 12)
