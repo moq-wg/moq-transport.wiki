@@ -5,3 +5,4 @@
 5. Renan Dincer [June 09-12]
 6. Martin Duke (Google) (10-12)
 7. Aman Sharma (Meta) (June 9 - 12)
+8. Alan Frindell (Meta) [June 9 - 12]
