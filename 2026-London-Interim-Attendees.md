@@ -6,3 +6,4 @@
 6. Martin Duke (Google) (10-12)
 7. Aman Sharma (Meta) (June 9 - 12)
 8. Alan Frindell (Meta) [June 9 - 12]
+9. Ali C. Begen (Ozyegin U) [June 11-12]
