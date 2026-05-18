@@ -9,3 +9,4 @@
 9. Ali C. Begen (Ozyegin U) [June 11-12]
 10. Yu You (Nokia) [June 10-12] (tentative)
 11. Christoph Neumann (Broadpeak) (June 11-12)
+12. Magnus Westerlund (Ericsson) [June 11-12]
