@@ -10,3 +10,4 @@
 10. Yu You (Nokia) [June 10-12] (tentative)
 11. Christoph Neumann (Broadpeak) (June 11-12)
 12. Magnus Westerlund (Ericsson) [June 11-12]
+13. Gwendal Simon (Synamedia) [June 11-12]
