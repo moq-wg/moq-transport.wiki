@@ -8,3 +8,4 @@
 8. Alan Frindell (Meta) [June 9 - 12]
 9. Ali C. Begen (Ozyegin U) [June 11-12]
 10. Yu You (Nokia) [June 10-12] (tentative)
+11. Christoph Neumann (Broadpeak) (June 11-12)
