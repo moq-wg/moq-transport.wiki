@@ -7,3 +7,4 @@
 7. Aman Sharma (Meta) (June 9 - 12)
 8. Alan Frindell (Meta) [June 9 - 12]
 9. Ali C. Begen (Ozyegin U) [June 11-12]
+10. Yu You (Nokia) [June 10-12] (tentative)
