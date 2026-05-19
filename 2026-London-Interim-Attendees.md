@@ -7,7 +7,7 @@
 7. Aman Sharma (Meta) (June 9 - 12)
 8. Alan Frindell (Meta) [June 9 - 12]
 9. Ali C. Begen (Ozyegin U) [June 11-12]
-10. Yu You (Nokia) [June 10-12]
+10. Yu You (Nokia) [June 9-12]
 11. Christoph Neumann (Broadpeak) (June 11-12)
 12. Magnus Westerlund (Ericsson) [June 11-12]
 13. Gwendal Simon (Synamedia) [June 11-12]
