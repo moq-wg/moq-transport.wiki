@@ -16,3 +16,4 @@
 16. Cullen Jennings (Cisco) [June 11-12]
 17. Suhas Nandakumar (Cisco) [June 9-12]
 18. Mo Zanaty (Cisco) [June 11-12]
+19. Rich Logan (Cisco) [June 9-10]
