@@ -193,3 +193,4 @@ Include documentation/specification for how the application works, link to serve
 4. Web based live streaming encoder (https://github.com/facebookexperimental/moq-encoder-player)
 6. Web based video conference demo (https://github.com/facebookexperimental/moq-encoder-player)
 7. Norsk (https://norsk.video) (proprietary, has experimental support for MoQ as an output)
+8. Quicr-mac - Video conferencing over MoQ on Mac/iOS (https://github.com/Quicr/quicr-mac)
