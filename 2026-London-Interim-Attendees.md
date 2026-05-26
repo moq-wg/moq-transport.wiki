@@ -19,3 +19,4 @@
 19. Rich Logan (Cisco) [June 9-10]
 20. Victor Vasiliev (Google) [June 10-12]
 21. Piers O'Hanlon (BBC) [June 9-11]
+22. Luca Niccolini (Meta) [June 9-10]
