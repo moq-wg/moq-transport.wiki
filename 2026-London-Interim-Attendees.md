@@ -22,3 +22,4 @@
 21. Piers O'Hanlon (BBC) [June 9-11]
 22. Luca Niccolini (Meta) [June 9-10]
 23. Leto Baxevanaki (Bitmovin) [June 11-12]
+24. Adrian Roe (Norsk) [June 12]
