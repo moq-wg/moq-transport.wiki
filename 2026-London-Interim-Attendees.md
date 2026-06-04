@@ -24,3 +24,4 @@
 23. Leto Baxevanaki (Bitmovin) [June 11-12]
 24. Adrian Roe (Norsk) [June 12]
 25. Brett Mertens (Datum) [June 10-12]
+26. Ryan McCartney (BBC) [June 9-12]
