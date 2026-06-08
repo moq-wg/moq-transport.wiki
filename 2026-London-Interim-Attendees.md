@@ -25,3 +25,4 @@
 24. Adrian Roe (Norsk) [June 12]
 25. Brett Mertens (Datum) [June 10-12]
 26. Ryan McCartney (BBC) [June 11-12]
+27. Nishant Nori (Meta) [June 9-10]
