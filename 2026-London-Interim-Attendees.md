@@ -19,7 +19,7 @@
 19. Upendra Sharma (Paramount) [June 11-12] *Tentative
 19. Rich Logan (Cisco) [June 9-10]
 20. Victor Vasiliev (Google) [June 10-12]
-21. Piers O'Hanlon (BBC) [June 9-11]
+21. Piers O'Hanlon (BBC) [June 11]
 22. Luca Niccolini (Meta) [June 9-10]
 23. Leto Baxevanaki (Bitmovin) [June 11-12]
 24. Adrian Roe (Norsk) [June 12]
