@@ -2,6 +2,16 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 ## 2026-06 London interim
 
+### [moq-encoder-player](https://github.com/facebookexperimental/moq-encoder-player)
+
+(From Jordi Cenzano)
+
+Encoder(moq-encoder-player) -> Relay(X) -> Player (moq-encoder-player)
+
+* draft-16 interop with mvfst relay https://fb.mvfst.net:9448/moq-relay
+* draft-16 interop with Lorenzo's relay https://lminiero.it:9000/
+
+
 ### moq-web
 
 (from Suhas Nandakumar)
