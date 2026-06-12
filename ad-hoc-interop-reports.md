@@ -17,3 +17,15 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 (from Kota Yatagai)
 
 * Moqtopus subscriber successfully negotiated SETUP and SUBSCRIBE/SUBSCRIBE_OK with imquic (lminiero.it:9000)
+
+### moxygen
+
+(from Alan Frindell and Aman Sharma)
+
+* Full draft-16 interop with google quiche
+
+* draft-18 interop between moq-web (Suhas) and the moxygen relay
+
+* Very minimal draft-18 interop with Lorenzo
+
+* draft-18 interop between Nokia and moxygen relay. Minimal interop between moxygen and Nokia relay
