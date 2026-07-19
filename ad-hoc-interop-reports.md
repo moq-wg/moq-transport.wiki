@@ -2,6 +2,15 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 ## 2026-07 IETF 126 (Vienna)
 
+moq-encoder-players MOQv18 - MOQMIv3 (Jordi Cenzano)
+* moxygen: 
+  * Verified video-audio publish - subscribe (PLAYBACK OK)
+* Nokia: 
+  * Verified video-audio publish - subscribe (PLAYBACK OK)
+* Lorenzo's (Meetecho): 
+  * Verified video-audio publish - subscribe (PLAYBACK OK)
+
+
 moxygen (Alan Frindell)
 
 * Nokia: 
