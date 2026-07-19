@@ -14,8 +14,7 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 moxygen (Alan Frindell)
 
 * Nokia: 
-  * Verified PUBLISH + SUB_TRACKs flow
-  * PUB_NS + SUBSCRIBE flow is broken
+  * Verified PUBLISH + SUB_TRACKs and PUB_NS + SUBSCRIBE flows
 
 * moq.pro/anon
   * QUIC connection fails with 401
