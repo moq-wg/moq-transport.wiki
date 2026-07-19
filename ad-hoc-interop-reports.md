@@ -21,6 +21,18 @@ moxygen (Alan Frindell)
   * QUIC connection fails with 401
   * WT connection requires buffering WT streams before 200 because of quic/wt/moq interactions.  Implementing
 
+[Moqtopus](https://github.com/kota-yata/Moqtopus) (Kota Yatagai) draft-18
+
+* Nokia
+  * PUBLISH_NS and SUBSCRIBE flow works for both subgroup and datagram
+  * REQUEST_UPDATE and corresponding OK or ERROR also works
+* Meetecho
+  * PUBLISH_NS and SUBSCRIBE flow works for both subgroup and datagram
+  * REQUEST_UPDATE and corresponding OK or ERROR also works
+* Moxygen
+  * PUBLISH_NS and SUBSCRIBE flow works for both subgroup and datagram
+  * REQUEST_UPDATE and corresponding OK or ERROR also works
+
 ## 2026-06 London interim
 
 ### [moq-encoder-player](https://github.com/facebookexperimental/moq-encoder-player)
