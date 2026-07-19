@@ -4,11 +4,11 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 moxygen (Alan Frindell)
 
-Nokia: 
+* Nokia: 
  * Verified PUBLISH + SUB_TRACKs flow
  * PUB_NS + SUBSCRIBE flow is broken
 
-moq.pro/anon
+* moq.pro/anon
  * QUIC connection fails with 401
  * WT connection requires buffering WT streams before 200 because of quic/wt/moq interactions.  Implementing
 
