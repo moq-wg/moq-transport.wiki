@@ -31,6 +31,11 @@ moxygen (Alan Frindell)
 * Moxygen
   * PUBLISH_NS and SUBSCRIBE flow works for both subgroup and datagram
   * REQUEST_UPDATE and corresponding OK or ERROR also works
+* Cloudflare
+  * PUBLISH_NS and SUBSCRIBE flow works for both subgroup and datagram
+  * REQUEST_UPDATE and corresponding OK or ERROR also works
+* moq.pro
+  * Both publisher and subscriber fails after SETUP with peer shutdown
 
 ## 2026-06 London interim
 
