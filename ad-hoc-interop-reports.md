@@ -15,6 +15,7 @@ moxygen (Alan Frindell)
 
 * Nokia: 
   * Verified PUBLISH + SUB_TRACKs and PUB_NS + SUBSCRIBE flows
+  * Passing all 41 data plane tests with draft-18 QUIC and WT
 
 * moq.pro/anon
   * QUIC connection fails with 401
