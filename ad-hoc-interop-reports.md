@@ -3,6 +3,8 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 ## 2026-07 IETF 126 (Vienna)
 
 [moq-encoder-player](https://github.com/facebookexperimental/moq-encoder-player) (Jordi Cenzano)
+
+### Working full audio + video Encoder -> relay -> Player
 * MOQTail (MOQv18 - MOQMIv3):
   * Verified video-audio publish - subscribe (PLAYBACK OK)
 * moxygen (MOQv18 - MOQMIv3): 
@@ -11,6 +13,10 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
   * Verified video-audio publish - subscribe (PLAYBACK OK)
 * Lorenzo's -Meetecho (MOQv18 - MOQMIv3): 
   * Verified video-audio publish - subscribe (PLAYBACK OK)
+
+### Failing Encoder -> relay -> Player
+* Cloudflare: Failing on SUBSCRIBE (closing QUIC stream)
+* Luke's cdn.moq.pro/anon : Failing on SUBSCRIBE (closing QUIC stream)
 
 
 moxygen (Alan Frindell)
