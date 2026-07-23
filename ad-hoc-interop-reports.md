@@ -2,7 +2,8 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 ## 2026-07 IETF 126 (Vienna)
 
-### [moq-encoder-player](https://github.com/facebookexperimental/moq-encoder-player) (Jordi Cenzano)
+### moq-encoder-player (Jordi Cenzano)
+[moq-encoder-player](https://github.com/facebookexperimental/moq-encoder-player) (Jordi Cenzano)
 
 #### Working full audio + video Encoder -> relay -> Player
 * MOQTail (MOQv18 - MOQMIv3):
