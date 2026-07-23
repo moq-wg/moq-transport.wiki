@@ -3,6 +3,8 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 ## 2026-07 IETF 126 (Vienna)
 
 [moq-encoder-player](https://github.com/facebookexperimental/moq-encoder-player) (Jordi Cenzano)
+* MOQTail (MOQv18 - MOQMIv3):
+  * Verified video-audio publish - subscribe (PLAYBACK OK)
 * moxygen (MOQv18 - MOQMIv3): 
   * Verified video-audio publish - subscribe (PLAYBACK OK)
 * Nokia (MOQv18 - MOQMIv3): 
