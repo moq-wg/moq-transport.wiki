@@ -2,6 +2,50 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 ## 2026-07 IETF 126 (Vienna)
 
+### aiomoqt (Giovanni Marzot) [remote]
+
+Link: [aiomoqt](https://github.com/gmarzot/aiomoqt) (Python asyncio MoQT over [aiopquic](https://github.com/gmarzot/aiopquic))
+
+Tested as publisher + subscriber client pair through each public relay, raw QUIC
+(moqt-18) and WebTransport: control-plane conformance (6-case suite: setup,
+announce, publish-namespace-done, subscribe-error, announce-subscribe,
+subscribe-before-announce) plus end-to-end object delivery (pub -> relay -> subs,
+objects counted at the subscriber).
+
+#### Working (MOQv18) — control plane + object delivery, raw QUIC + WT
+
+*   moxygen (fb.mvfst.net:9448):
+    *   Verified publish - subscribe, objects delivered end-to-end
+*   Nokia (moqt.nokiaresearch.com:4443):
+    *   Verified publish - subscribe, objects delivered end-to-end
+    *   Relay holds SUBSCRIBE_OK until upstream serves (forward-and-wait model); objects flow — noted, not a failure
+*   Lorenzo's - Meetecho imquic (lminiero.it:9000):
+    *   Verified publish - subscribe, objects delivered end-to-end (verified 2026-07-24)
+*   openmoq moqx (moqx-main.ci.openmoq.org:4433):
+    *   Verified publish - subscribe, objects delivered end-to-end, MOQv14/v16/v18
+
+#### Failing (MOQv18)
+
+*   Cloudflare (draft-18-interop.cloudflare.mediaoverquic.com): control plane passes
+    (publisher sends PUB_NS + PUBLISH), object delivery fails: (can debug together as needed)
+    *   Reproducible on raw QUIC and WT, 3 attempts each
+*   Luke's cdn.moq.pro/anon: subscribe-error and subscribe-before-announce cases fail;
+    eager SUBSCRIBE_OK observed with zero objects forwarded. (can debug together as needed) 
+
+#### aiomoqt as relay (peer clients -> aiomoqt server, raw QUIC + WT)
+
+*   Working: moq-rs (v14), moq-rs draft-16 fork, moqx, moxygen clients — pass at MOQv14/v16
+*   MOQv18 relay-side had control-plane bugs fixed on the 0.11.0 branch (unreleased)
+
+#### Notes
+
+*   Compat tolerances are opt-in and annotated in TAP output, never silently passed.
+    At v18: Cloudflare endpoints require PUB_NS + PUBLISH (publish-both). At v16 only:
+    tolerate CF d16 fork's truncated trailing-extensions block (lenient-extensions)
+    and libquicr's non-spec error codes.
+*   Full matrix (v14/v16/v18 x raw QUIC/WT, incl. join + fetch tiers):
+    [CI run](https://github.com/gmarzot/aiomoqt/actions/runs/29843060433)
+
 ### moq-encoder-player (Jordi Cenzano)
 Link: [moq-encoder-player](https://github.com/facebookexperimental/moq-encoder-player)
 
