@@ -23,12 +23,19 @@ objects counted at the subscriber).
     *   Verified publish - subscribe, objects delivered end-to-end (verified 2026-07-24)
 *   openmoq moqx (moqx-main.ci.openmoq.org:4433):
     *   Verified publish - subscribe, objects delivered end-to-end, MOQv14/v16/v18
+*   moqtail (relay18.moqtail.dev):
+    *   Verified publish - subscribe, objects delivered end-to-end (verified 2026-07-24)
 
 #### Failing (MOQv18)
 
 *   Cloudflare (draft-18-interop.cloudflare.mediaoverquic.com): control plane passes
     (publisher sends PUB_NS + PUBLISH), object delivery fails: (can debug together as needed)
     *   Reproducible on raw QUIC and WT, 3 attempts each
+*   Cloudflare (draft-18-interop.cloudflare.mediaoverquic.com): much improved after the
+    2026-07 moq-rs updates — single-subscriber object delivery now passes. Still failing
+    under concurrent subscribers: with 3 subscribers, one never completes SUBSCRIBE
+    (request timeout, code=2) and the receiving subscribers get a partial set
+    (763/912 complete objects). Identical on raw QUIC and WT (verified 2026-07-24).
 *   Luke's cdn.moq.pro/anon: subscribe-error and subscribe-before-announce cases fail;
     eager SUBSCRIBE_OK observed with zero objects forwarded. (can debug together as needed) 
 
