@@ -44,6 +44,14 @@ objects counted at the subscriber).
 *   Working: moq-rs (v14), moq-rs draft-16 fork, moqx, moxygen clients — pass at MOQv14/v16
 *   MOQv18 relay-side had control-plane bugs fixed on the 0.11.0 branch (unreleased)
 
+*   Working at MOQv18 (official nightly 2026-07-24, docker, control plane): moxygen and
+    moqx clients (raw QUIC + WT); imquic and moq5 clients (raw QUIC only — their WT
+    connects fail on a known server-side H3 SETTINGS gap, fix in progress)
+*   Failing at MOQv18: moq-dev-js, moq-dev-rs, moq-go, moq-rs-draft-18, moqtopus,
+    xquic clients — d18 session-establishment defects on our side, fixed with
+    reproducing tests on the unreleased 0.11.0 branch; re-validation lands with the
+    0.11.0 release
+
 #### Notes
 
 *   Compat tolerances are opt-in and annotated in TAP output, never silently passed.
