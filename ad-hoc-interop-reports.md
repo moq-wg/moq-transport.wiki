@@ -1,5 +1,12 @@
 Capturing anecdotal reports of interop achieved during hackathons, etc.
 
+## 2026-09 Virtual Interop Hackathon
+
+Main interop target: Draft 18
+
+`[Please put notes here!]`
+
+
 ## 2026-07 IETF 126 (Vienna)
 
 ### aiomoqt (Giovanni Marzot) [remote]
