@@ -6,6 +6,46 @@ Main interop target: Draft 18
 
 `[Please put notes here!]`
 
+### moxygen
+
+An enhanced version of the moxygen conformance_script is available.  It includes new tests for:
+
+* FETCH
+* Joining FETCH
+* PUBLISH + SUBSCRIBE_TRACKS
+
+Additionally (almost?) all subgroup/datagram header bits are checked to ensure they pass through the relay.
+
+There are a total of 76 tests.
+
+```
+========================================================================
+MoQT conformance matrix
+========================================================================
+
+Sections:
+  1. Basic Forwarding Preferences
+  2. Object and Group Counts
+  3. Object Sizes
+  4. Group and Object Increments
+  5. End of Group Markers
+  6. Extensions
+  7. Complex Scenarios
+  8. PUBLISH
+  9. FETCH Ranges
+  10. Joining FETCH
+```
+
+So far only moxygen and moqx can pass all tests.
+
+moq-rs (CloudFlare) was able to pass sections 1-7, and is working on a SUBSCRIBE_TRACKS implementation required for 8.  They asked to be excluded from FETCH tests.
+
+moqtail was able to pass sections 1-7.  PUBLISH fixes are in-progress.  Passed 4 of 17 FETCH tests.
+
+moq-dev, stitcher-moq and lmquic do not support prefix based routing yet, so the conformance test can't run with them.
+
+moqt-nr (Nokia) doesn't preserve subgroup semantics like "First object in Subgroup" or publisher priority, which is now a requirement for all conformance tests.
+
 
 ## 2026-07 IETF 126 (Vienna)
 
