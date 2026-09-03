@@ -36,11 +36,28 @@ Sections:
   10. Joining FETCH
 ```
 
-So far only moxygen and moqx can pass all tests.
+So far only moxygen can pass all tests, though there's some flakiness.  Recent example:
+
+```
+moxygen (Meta):
+  18/quic        : ✅ ✅ ❌ ✅ ✅ ✅ ✅ ✅ ✅ ❌    74/76
+  18/webtransport: ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌    75/76
+```
+
+moqtail opted out of some FETCH tests but did the best for interop:
+
+```
+moqtail (OzU):
+  18/webtransport: ✅ ✅ ✅ ✅ ✅ ✅ ❌ ✅ ⬜ ❌    53/59
+```
 
 moq-rs (CloudFlare) was able to pass sections 1-7, and is working on a SUBSCRIBE_TRACKS implementation required for 8.  They asked to be excluded from FETCH tests.
 
-moqtail was able to pass sections 1-7.  PUBLISH fixes are in-progress.  Passed 4 of 17 FETCH tests.
+```
+moq-rs (draft-18) (Cloudflare):
+  18/quic        : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌ ⬜ ❌    43/59
+  18/webtransport: ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌ ⬜ ❌    43/59
+```
 
 moq-dev, stitcher-moq and lmquic do not support prefix based routing yet, so the conformance test can't run with them.
 
