@@ -22,7 +22,7 @@ Role: moq-chat client (same restrictions)
 
 Source Code: https://github.com/google/quiche/tree/main/quiche/quic/moqt
 
-Draft support: moq-transport-16
+Draft support: moq-transport-18
 
 Documentation: https://github.com/google/quiche/README.md
 
