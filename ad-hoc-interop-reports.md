@@ -1,10 +1,14 @@
 Capturing anecdotal reports of interop achieved during hackathons, etc.
 
+## 2026-10 Seattle Interim
+
+Main interop target: Draft 22 (Also Draft 18)
+
+`[Please put notes here!]`
+
 ## 2026-09 Virtual Interop Hackathon
 
 Main interop target: Draft 18
-
-`[Please put notes here!]`
 
 ### moxygen
 
