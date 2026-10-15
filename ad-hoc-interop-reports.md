@@ -34,7 +34,6 @@ subscribe-before-announce, data-subgroup-basic):
 | 18 | xquic-draft-18 (runner docker) | 6/8 | | rendezvous-timeout, data-subgroup-basic |
 | 18 | libquicr (us-west-2) | 5/8 | 5/8 | subscribe-error, rendezvous-timeout, data-subgroup-basic |
 
-<img width="2091" height="655" alt="image" src="https://github.com/user-attachments/assets/061a2285-eb7b-487c-97e8-cbe61c5e3067" />
 <img width="1287" height="1741" alt="image" src="https://github.com/user-attachments/assets/44984d28-0e61-42e6-88c1-f252992c310d" />
 
 
