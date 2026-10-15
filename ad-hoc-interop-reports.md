@@ -88,6 +88,25 @@ oracle draft-16 also couldn't initiate the run due to a PUBLISH_NAMESPACE error.
 
 Also ran the Nokia interop tests (draft 18 only?) vs moxygen relay and passed 19 of 21.
 
+### Cisco MoQ Interop Results
+
+moq-web client successfully did media (audio, video, roster, catalog/msf) with 
+the following relays
+- Cisco Laps (draft-18)
+- mvfst (draft-18/draft-22)
+- Nokia (draft-22)
+- moqTail (draft-18/draft-22)
+
+mac client had successfully interop with
+- mvfst (draft-18)
+- Cisco Laps (draft-18)
+- moqTail (draft-18)
+
+android client had successfully interop with
+- mvfst (draft-18)
+- Cisco Laps (draft-18)
+- moqTail (draft-18)
+
 
 ## 2026-09 Virtual Interop Hackathon
 
