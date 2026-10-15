@@ -43,11 +43,43 @@ moqarena (MarzResearch):
 
 ~~~
 
-Draft-18 runs against quiche-moq
+Draft-18 runs
 
 ~~~
-  quiche-moq (Google): SKIP_FETCH=1
-    18/webtransport: ✅ ✅ ❌ ✅ ✅ ✅ ✅ ❌ ⬜ ⬜    41/50
+imquic (Meetecho):
+  18/quic        : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌    29/76
+  18/webtransport: ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌        -  [no subscribe; 2 probes in 14s]
+
+moq (moq-dev) (Luke Curley):
+  18/quic        : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌     4/76
+  18/webtransport: ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌     4/76
+
+moq-rs (draft-18) (Cloudflare):
+  18/quic        : ❌ ❌ ❌ ❌ ❌ ✅ ❌ ❌ ❌ ❌    52/76
+  18/webtransport: ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌    75/76
+
+moqt-nokiaresearch (Nokia):
+  18/quic        : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ✅ ❌ ❌    22/76
+  18/webtransport: ❌ ❌ ❌ ❌ ❌ ❌ ❌ ✅ ❌ ❌    21/76
+
+moqtail-draft-18 (OzU):
+  18/quic        : ❌ ❌ ❌ ✅ ❌ ❌ ✅ ✅ ❌ ❌    50/76
+  18/webtransport: ❌ ❌ ❌ ✅ ❌ ❌ ✅ ✅ ❌ ❌    51/76
+
+moqx (OpenMOQ):
+  18/quic        : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌    75/76
+  18/webtransport: ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌    75/76
+
+moxygen (Meta):
+  18/quic        : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌ ❌    66/76
+  18/webtransport: ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌ ❌    68/76
+
+quiche-moq (Google): SKIP_FETCH=1
+  18/webtransport: ✅ ✅ ❌ ✅ ✅ ✅ ✅ ❌ ⬜ ⬜    41/50
+
+stitcher-moq (moq-dev deployment) (Paramount):
+  18/quic        : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌     3/76
+  18/webtransport: ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌     3/76
 ~~~
 
 laps/libquicr draft-18 didn't preserve publisher priority, which is a prerequisite for the test run, so we don't have complete results there yet.
