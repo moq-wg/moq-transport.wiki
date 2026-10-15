@@ -4,7 +4,56 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 Main interop target: Draft 22 (Also Draft 18)
 
-`[Please put notes here!]`
+### moxygen
+
+Enhanced moxygen conformance runs against multiple implementations.
+
+~~~
+Sections:
+  1. Basic Forwarding Preferences
+  2. Object and Group Counts
+  3. Object Sizes
+  4. Group and Object Increments
+  5. End of Group Markers
+  6. Extensions
+  7. Complex Scenarios
+  8. PUBLISH
+  9. FETCH Ranges
+  10. Joining/fill FETCH
+
+Legend: ✅ all tests passed   ❌ one or more failed   ⬜ not reached
+
+moqt-nokiaresearch (draft-22) (Nokia):
+  22/quic        : ❌ ❌ ✅ ✅ ❌ ❌ ❌ ✅ ❌ ❌    62/76
+
+moqtail (OzU):
+  22/quic        : ❌ ❌ ❌ ✅ ❌ ❌ ❌ ✅ ❌ ❌    56/76
+  22/webtransport: ❌ ❌ ❌ ✅ ❌ ❌ ✅ ✅ ❌ ✅    58/76
+
+moxygen (Meta):
+  22/quic        : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌ ❌    67/76
+  22/webtransport: ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ❌ ❌    67/76
+
+stitcher-moq (moq-dev deployment) (Paramount):
+  22/quic        : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌     1/76
+  22/webtransport: ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌     2/76
+
+moqarena (MarzResearch):
+  22/quic: ❌ ❌ ❌ ✅ ❌ ❌ ✅ ❌ ❌ ❌    43/76
+
+~~~
+
+Draft-18 runs against quiche-moq
+
+~~~
+  quiche-moq (Google): SKIP_FETCH=1
+    18/webtransport: ✅ ✅ ❌ ✅ ✅ ✅ ✅ ❌ ⬜ ⬜    41/50
+~~~
+
+laps/libquicr draft-18 didn't preserve publisher priority, which is a prerequisite for the test run, so we don't have complete results there yet.
+
+oracle draft-16 also couldn't initiate the run due to a PUBLISH_NAMESPACE error.
+
 
 ## 2026-09 Virtual Interop Hackathon
 
