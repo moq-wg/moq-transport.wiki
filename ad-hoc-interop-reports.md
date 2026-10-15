@@ -54,6 +54,8 @@ laps/libquicr draft-18 didn't preserve publisher priority, which is a prerequisi
 
 oracle draft-16 also couldn't initiate the run due to a PUBLISH_NAMESPACE error.
 
+Also ran the Nokia interop tests (draft 18 only?) vs moxygen relay and passed 19 of 21.
+
 
 ## 2026-09 Virtual Interop Hackathon
 
