@@ -6,8 +6,11 @@ Main interop target: Draft 22 (Also Draft 18)
 
 ### aiomoqt (Giovanni Marzot)
 
-**Open test relay** (interop fixture: no auth, no cache), drafts 22/21/20/18/16/14, IPv4:
-`moqt://moqarena.marzresearch.net:4443` · `https://moqarena.marzresearch.net:4443/`
+**Open test relay** (interop fixture: no auth, no cache), drafts 22/21/20/18/16/14:
+
+`moqt://moqarena.marzresearch.net:4443`
+`https://moqarena.marzresearch.net:4443`
+
 d22 moq-test score: see moqarena above (43/76, QUIC). Not yet at d20+: FETCH, joining FETCH, PUBLISH through the relay.
 
 **moq-test, d18** (self-run in our CI; openmoq/moxygen moq-test v0.3.5, aiomoqt relay as SUT): 76/76 QUIC, 76/76 WebTransport.
