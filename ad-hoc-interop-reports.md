@@ -4,6 +4,40 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 Main interop target: Draft 22 (Also Draft 18)
 
+### aiomoqt (Giovanni Marzot)
+
+**Open test relay** (interop fixture: no auth, no cache), drafts 22/21/20/18/16/14, IPv4:
+`moqt://moqarena.marzresearch.net:4443` · `https://moqarena.marzresearch.net:4443/`
+d22 moq-test score: see moqarena above (43/76, QUIC). Not yet at d20+: FETCH, joining FETCH, PUBLISH through the relay.
+
+**moq-test, d18** (self-run in our CI; openmoq/moxygen moq-test v0.3.5, aiomoqt relay as SUT): 76/76 QUIC, 76/76 WebTransport.
+
+**Nokia interop page**: clean d18 runs — https://moqt.nokiaresearch.com:8080/static/interops/interop.html
+
+**aiomoqt client → relays** (moq-interop-runner client, 8 cases: setup-only, announce-only,
+publish-namespace-done, subscribe-error, rendezvous-timeout, announce-subscribe,
+subscribe-before-announce, data-subgroup-basic):
+
+| Draft | Relay | QUIC | WT | Cases not passed |
+|---|---|---|---|---|
+| 22 | moxygen (fb.mvfst.net:9448) | 8/8 | 8/8 | |
+| 22 | Nokia (moqt.nokiaresearch.com:8443) | 8/8 | 8/8 | |
+| 22 | moqtail (relay.moqtail.dev:8244) | 8/8 | 8/8 | |
+| 22 | imquic (lminiero.it:9000) | 8/8 | 8/8 | |
+| 22 | moq-dev (cdn.moq.dev/anon) | 7/8 | 7/8 | rendezvous-timeout |
+| 22 | stitcher-moq | 6/8 | 6/8 | rendezvous-timeout, data-subgroup-basic |
+| 18 | moq-rs (draft-18-interop.cloudflare) | 8/8 | 8/8 | |
+| 18 | Nokia (moqt.nokiaresearch.com:4443) | 8/8 | – | |
+| 18 | moxygen, moqlivemock (runner docker) | 8/8 | | |
+| 18 | moqtail (relay.moqtail.dev) | 7/8 | 7/8 | rendezvous-timeout |
+| 18 | moqx (moqx-main) | 7/8 | 7/8 | data-subgroup-basic |
+| 18 | xquic-draft-18 (runner docker) | 6/8 | | rendezvous-timeout, data-subgroup-basic |
+| 18 | libquicr (us-west-2) | 5/8 | 5/8 | subscribe-error, rendezvous-timeout, data-subgroup-basic |
+
+<img width="2091" height="655" alt="image" src="https://github.com/user-attachments/assets/061a2285-eb7b-487c-97e8-cbe61c5e3067" />
+<img width="1287" height="1741" alt="image" src="https://github.com/user-attachments/assets/44984d28-0e61-42e6-88c1-f252992c310d" />
+
+
 ### moxygen
 
 Enhanced moxygen conformance runs against multiple implementations.
