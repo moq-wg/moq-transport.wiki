@@ -1,5 +1,9 @@
 Capturing anecdotal reports of interop achieved during hackathons, etc.
 
+## 2026-11 IETF 127 (San Francisco)
+
+[Add notes here]
+
 ## 2026-10 Seattle Interim
 
 Main interop target: Draft 22 (Also Draft 18)
