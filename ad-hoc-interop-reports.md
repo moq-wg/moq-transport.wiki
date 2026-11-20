@@ -2,7 +2,55 @@ Capturing anecdotal reports of interop achieved during hackathons, etc.
 
 ## 2026-11 IETF 127 (San Francisco)
 
-[Add notes here]
+### moxygen
+
+~~~
+  aiomoqt (relay) (MarzResearch):
+    22/quic         : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+    22/webtransport : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+
+  imquic (Meetecho):
+    22/quic         : ❌ ❌ ❌ ❌ ❌ ❌ ✅ ❌ ❌ ❌   31/76
+    22/webtransport : couldn't connect, TBD
+
+  moq (moq-dev) (Luke Curley):
+    22/quic         : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌    2/76
+    22/webtransport : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌    4/76
+
+  moq-ng (Cloudflare, experimental) (Cloudflare):
+    22/quic         : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+    22/webtransport : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+
+  moqt-nokiaresearch (Nokia):
+    22/quic         : ✅ ✅ ✅ ✅ ❌ ✅ ✅ ✅ ❌ ❌   70/76
+    22/webtransport : ✅ ✅ ✅ ✅ ❌ ✅ ✅ ✅ ❌ ❌   70/76
+
+  moqtail (OzU):
+    22/quic         : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+    22/webtransport : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+
+  moqx (OpenMOQ):
+    22/quic         : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+    22/webtransport : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+
+  moxygen (Meta):
+    22/quic         : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+    22/webtransport : ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅ ✅   76/76
+
+  Oracle Relay (Oracle):  -- couldn't connect TBD
+
+  quiche-moq (Google):
+    22/webtransport : ❌ ❌ ❌ ✅ ❌ ❌ ✅ ❌ ❌ ❌   42/76
+
+  red5-moq-relay (Red5):
+    22/quic         : ✅ ✅ ✅ ✅ ✅ ✅ ❌ ✅ ✅ ✅   75/76
+    22/webtransport : ✅ ✅ ✅ ✅ ✅ ✅ ❌ ✅ ✅ ✅   75/76
+
+  stitcher-moq (moq-dev deployment) (Paramount):
+    22/quic         : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌    4/76
+    22/webtransport : ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌ ❌    4/76
+~~~
+
 
 ## 2026-10 Seattle Interim
 
