@@ -183,6 +183,17 @@ Support: Latest MOQT
 - **Relay**: https://cdn.moq.dev/anon
 - **Demo**: https://moq.dev
 
+### 16. moqx
+- **Language**: C++
+- **Roles**: Relay, with object cache, upstream relays and MoQ Cluster meshes
+- **Source**: https://github.com/openmoq/moqx
+- **Affiliation**: OpenMOQ
+- **Drafts**: 16, 18, 22 (negotiated over ALPN; draft-22 support is partial)
+- **Protocols**: raw QUIC and WebTransport (mvfst or picoquic), QMux over TCP
+- **Relay**: `moqt://moqx-main.ci.openmoq.org:4433` and `https://moqx-main.ci.openmoq.org:4433/moq-relay` (deployed from main)
+- **Container image**: `ghcr.io/openmoq/moqx`
+- **Notes**: Built on moxygen. LocalForwarder mode serves each subscriber from its own IO thread, so fan-out scales across cores.
+
 ## Applications built on moqt
 
 Include documentation/specification for how the application works, link to server
