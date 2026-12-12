@@ -110,13 +110,18 @@ Roles: Client (Publisher and Subscriber for media applications)
 
 Source: https://github.com/facebookexperimental/moq-encoder-player
 
-### 9. aiomoqt (draft-14, draft-16)
+### 9. aiomoqt (draft-16, draft-18, draft-20, draft-22)
 
-Language: Python
+Language: Python (asyncio)
 
-Roles: Client(Publisher and Subscriber), Server(Publisher and Subscriber), Protocol API
+Roles: Client (Publisher and Subscriber), Server (Publisher and Subscriber), Relay, Protocol API, media packaging (MSF, LOC, CMSF)
 
 Source: https://github.com/gmarzot/aiomoqt
+
+Package: https://pypi.org/project/aiomoqt/
+
+Protocols: raw QUIC and WebTransport. Draft-14 is deprecated and is removed in 0.15.0.
+
 
 ### 10. moqtail (draft-10)
 
